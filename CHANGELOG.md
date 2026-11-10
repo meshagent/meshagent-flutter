@@ -1,3 +1,6 @@
+## [Unreleased]
+- RoomConnectionScope now reauthorizes internal reconnects instead of reusing the initial participant token.
+
 ## [0.56.2]
 - Breaking change: effective-access requests now require a roles list and send roles separately from capability relations.
 

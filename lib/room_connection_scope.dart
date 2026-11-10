@@ -139,7 +139,10 @@ class _RoomConnectionScopeState extends State<RoomConnectionScope> {
       final cli =
           widget.roomClientFactory?.call(connection!) ??
           RoomClient(
-            protocolFactory: WebSocketClientProtocol.createFactory(url: connection!.roomUrl, token: connection!.jwt),
+            protocolFactory: WebSocketClientProtocol.createFactory(
+              url: connection!.roomUrl,
+              tokenProvider: RoomConnectionTokenProvider(initialConnection: connection!, authorization: () => widget.authorization()),
+            ),
           );
 
       var connectionEstablished = false;
