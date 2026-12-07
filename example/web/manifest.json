@@ -1,11 +1,11 @@
 {
-    "name": "meshagent_flutter_example",
-    "short_name": "meshagent_flutter_example",
+    "name": "MeshAgent Flutter Example",
+    "short_name": "Flutter Demo",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "A Flutter SDK example that connects to a MeshAgent room and shows its connection status.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
